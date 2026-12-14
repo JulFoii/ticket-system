@@ -3,7 +3,7 @@
 # --experimental-sqlite-Flag und ohne ExperimentalWarning.
 # Tag plus OCI-Index-Digest: Builds desselben Commits verwenden bytegenau
 # dasselbe Multi-Arch-Basisimage. Dependabot aktualisiert beides per PR.
-FROM node:26.12-alpine@sha256:40cd011b55415bc894e45b02fdd5a5dfde056921b7d23a64c74f80497af48797
+FROM node:26.15-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e
 
 WORKDIR /app
 
